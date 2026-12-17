@@ -1,0 +1,10 @@
+{
+  "name": "Remix Hộ Chiếu Đọc Sách — Reading Passport",
+  "description": "Ứng dụng Hộ Chiếu Đọc Sách (Reading Passport) giúp học sinh định danh công dân đọc sách, check-in cảm xúc, kiểm tra đọc hiểu cùng AI và xếp hạng thành tích đọc sách.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
